@@ -11,3 +11,10 @@ When data is ingested into arkimet, it is scanned and annotated with metadata, s
 Datasets can be queried with a comprehensive query language, both locally and over the network using an HTTP-based protocol.
 Old data can be archived using an automatic maintenance procedure, and archives can be taken offline and back online at will. A summary of offline data is kept online, so that arkimet is able to report that more data for a query would be available but is currently offline.
 
+----
+
+See also:
+
+[[Features|Features]]
+
+[[Factsheet|Factsheet]]
